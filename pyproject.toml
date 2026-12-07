@@ -1,0 +1,11 @@
+[project]
+name = "linkedin-name-recorder"
+version = "0.1.0"
+description = "Event-driven LinkedIn name pronunciation recorder for Linux/PipeWire and the Android Emulator"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "uiautomator2>=3.9.0",
+    "yt-dlp[default]>=2026.12.6",
+]
