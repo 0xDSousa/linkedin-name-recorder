@@ -9,6 +9,16 @@ Automate recording a LinkedIn name pronunciation clip on Linux (PipeWire) using 
 
 Instead of relying on fragile hardcoded sleeps, `record_linkedin.py` is **fully event-driven**: it detects the exact moment Android opens the emulator microphone, unpauses a pre-loaded `mpv` instance in ~3–5 ms, stops as soon as playback drains (or LinkedIn hits its 10-second cap), restores your real microphone immediately, and pauses on LinkedIn's **Preview** screen so you can listen and click **Apply → Save** yourself.
 
+Quick links: [Setup](#full-setup-guide-ubuntu-2404--pipewire) · [Usage](#usage) · [CLI Options](#cli-options) · [How It Works](#how-it-works) · [License](#license)
+
+```mermaid
+flowchart LR
+    A["Audio File / YouTube URL"] --> B["yt-dlp<br/>10 s slice"]
+    B --> C["mpv<br/>socketpair IPC"]
+    C --> D["PipeWire<br/>pw-loopback virtual mic"]
+    D --> E["QEMU / Android<br/>LinkedIn Recorder"]
+```
+
 ## Full Setup Guide (Ubuntu 24.04 / PipeWire)
 
 ### 1. Install system dependencies
