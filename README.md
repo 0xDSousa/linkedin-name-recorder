@@ -1,4 +1,6 @@
-# LinkedIn Name Pronunciation Recorder
+<p align="center">
+  <img src="assets/banner.svg" alt="LinkedIn Name Recorder — Event-driven PipeWire + mpv + Android Emulator audio pipeline on Linux" width="100%" />
+</p>
 
 Automate recording a LinkedIn name pronunciation clip on Linux (PipeWire) using an Android Studio Emulator and **any local audio file or YouTube URL**.
 
