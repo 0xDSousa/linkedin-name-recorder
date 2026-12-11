@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" width="860" height="240" role="img" aria-label="LinkedIn Name Recorder — Event-driven PipeWire + mpv + Android Emulator audio pipeline">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081022" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#18132E" />
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="35%" r="36%">
+      <stop offset="0%" stop-color="#0A66C2" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0A66C2" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowB" cx="85%" cy="80%" r="42%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <linearGradient id="titleAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#bg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#glowA)" />
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#glowB)" />
+
+  <!-- Subtle corner pulse -->
+  <g opacity="0.16" stroke="#A78BFA" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 744 56 L 758 56 L 766 40 L 776 70 L 786 46 L 794 56 L 814 56" />
+  </g>
+
+  <!-- Emblem: Halo ring + PipeWire waveform -->
+  <g transform="translate(118, 120)">
+    <circle cx="0" cy="0" r="64" fill="#0F172A" opacity="0.9" />
+    <circle cx="0" cy="0" r="60" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="312 66" transform="rotate(-18)" />
+    <circle cx="43" cy="-42" r="9" fill="#A78BFA" />
+    <circle cx="43" cy="-42" r="14" fill="#A78BFA" opacity="0.22" />
+
+    <rect x="-32" y="-10" width="7" height="20" rx="3.5" fill="#38BDF8" opacity="0.8" />
+    <rect x="-20" y="-22" width="7" height="44" rx="3.5" fill="#38BDF8" />
+    <rect x="-8"  y="-32" width="7" height="64" rx="3.5" fill="url(#ringGrad)" />
+    <rect x="4"   y="-26" width="7" height="52" rx="3.5" fill="url(#ringGrad)" />
+    <rect x="16"  y="-17" width="7" height="34" rx="3.5" fill="#A78BFA" />
+    <rect x="28"  y="-9"  width="7" height="18" rx="3.5" fill="#A78BFA" opacity="0.8" />
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="220" y="95" font-size="46" font-weight="800" letter-spacing="-1.1" fill="#F8FAFC">
+      LinkedIn <tspan fill="url(#titleAccent)">Recorder</tspan>
+    </text>
+    <text x="222" y="129" font-size="16.5" font-weight="400" fill="#94A3B8">
+      Event-driven PipeWire + mpv + Android Emulator audio pipeline on Linux
+    </text>
+
+    <g transform="translate(220, 152)">
+      <rect x="0" y="0" width="560" height="42" rx="21" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <circle cx="24" cy="21" r="5" fill="#38BDF8" />
+      <text x="42" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#E2E8F0">
+        mpv IPC → pw-loopback → QEMU mic <tspan fill="#64748B">(~4 ms)</tspan>
+      </text>
+      <rect x="462" y="10" width="84" height="22" rx="11" fill="#A78BFA" opacity="0.18" />
+      <text x="504" y="25" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0.7" fill="#C4B5FD">PIPEWIRE</text>
+    </g>
+  </g>
+</svg>
