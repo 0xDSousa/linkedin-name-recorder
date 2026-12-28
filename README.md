@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="LinkedIn Name Recorder — Event-driven PipeWire + mpv + Android Emulator audio pipeline on Linux" width="100%" />
+  <img src="assets/banner.svg" alt="LinkedIn Name Recorder: Event-driven PipeWire + mpv + Android Emulator audio pipeline on Linux" width="100%" />
 </p>
 
 Automate recording a LinkedIn name pronunciation clip on Linux (PipeWire) using an Android Studio Emulator and **any local audio file or YouTube URL**.
 
 > [!NOTE]
-> **Why does this exist?** Mostly to make LinkedIn a little more fun — and as an excuse to over-engineer a 10-second button press into a fun systems-integration exercise combining PipeWire virtual audio routing, anonymous `socketpair` IPC with `mpv`, QEMU audio stream introspection, `yt-dlp`, and Android emulator UI automation via `uiautomator2`.
+> **Why does this exist?** Mostly to make LinkedIn a little more fun, and as an excuse to over-engineer a 10-second button press into a systems-integration exercise combining PipeWire virtual audio routing, anonymous `socketpair` IPC with `mpv`, QEMU audio stream introspection, `yt-dlp`, and Android emulator UI automation via `uiautomator2`.
 >
 > **For learning and educational purposes only.** This project is not affiliated with, endorsed by, or connected to LinkedIn. Please respect LinkedIn's Terms of Service and copyright when choosing audio clips.
 
@@ -30,10 +30,10 @@ Make sure your system runs PipeWire (default on Ubuntu 24.04) and install the re
 sudo apt update && sudo apt install -y mpv pulseaudio-utils pipewire-bin ffmpeg
 ```
 
-- `mpv` — audio playback into PipeWire
-- `pulseaudio-utils` — provides `pactl` (PipeWire's PulseAudio compatibility CLI)
-- `pipewire-bin` — provides `pw-loopback` (creates the temporary virtual microphone)
-- `ffmpeg` — enables downloading only the requested ~10 s audio slice for YouTube URLs
+- `mpv`: audio playback into PipeWire
+- `pulseaudio-utils`: provides `pactl` (PipeWire's PulseAudio compatibility CLI)
+- `pipewire-bin`: provides `pw-loopback` (creates the temporary virtual microphone)
+- `ffmpeg`: enables downloading only the requested ~10 s audio slice for YouTube URLs
 - **Optional (recommended for YouTube URLs):** install `node` or `deno` so `yt-dlp` has a JavaScript runtime for full format extraction.
 
 Install **[uv](https://docs.astral.sh/uv/)** if you don't already have it:
@@ -70,7 +70,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 3. Grant **Microphone** permission to LinkedIn once:
    - Either via **Android Settings → Apps → LinkedIn → Permissions → Microphone → Allow only while using the app**,
    - Or by opening your **Profile → Edit intro → Name pronunciation**, holding the mic button once, and accepting Android's permission prompt.
-4. Close the emulator cleanly so it saves a **Quick Boot snapshot** — future runs will boot straight back into your already-authenticated LinkedIn session in a few seconds.
+4. Close the emulator cleanly so it saves a **Quick Boot snapshot**; future runs will boot straight back into your already-authenticated LinkedIn session in a few seconds.
 
 ### 4. Clone this repository and install Python dependencies
 ```bash
@@ -109,7 +109,7 @@ uv run record_linkedin.py "https://www.youtube.com/watch?v=dQw4w9WgXcQ" \
 Your audio file does **not** need to be 10 seconds long:
 
 - **Shorter than 10 s**: records the exact length of the clip, then releases the hold-to-record button as soon as `mpv` finishes draining its PipeWire buffer.
-- **Longer than 10 s**: records the **first 10 seconds**. The instant LinkedIn reaches its 10-second limit and stops capturing, QEMU corks its PipeWire stream (`Corked: yes`), which the script detects immediately — stopping `mpv`, releasing touch, restoring your mic, and stopping on the Preview screen without waiting for the rest of the file.
+- **Longer than 10 s**: records the **first 10 seconds**. The instant LinkedIn reaches its 10-second limit and stops capturing, QEMU corks its PipeWire stream (`Corked: yes`), which the script detects immediately: stopping `mpv`, releasing touch, restoring your mic, and stopping on the Preview screen without waiting for the rest of the file.
 - **Slice from the middle of a track**: combine `--clip-start` (e.g. `43`, `1:23`, `1m23s`) and optionally `--clip-duration` (e.g. `6`).
 
 ## CLI Options
@@ -148,4 +148,4 @@ Your audio file does **not** need to be 10 seconds long:
 
 ## License
 
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
+Licensed under the [MIT License](LICENSE).
