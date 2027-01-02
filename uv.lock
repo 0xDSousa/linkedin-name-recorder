@@ -669,7 +669,7 @@ wheels = [
 
 [[package]]
 name = "uiautomator2"
-version = "3.12.0"
+version = "3.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "adbutils" },
@@ -679,9 +679,9 @@ dependencies = [
     { name = "requests" },
     { name = "retry2" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e9/b3/3397f520b024d2b8924c451c2301525fcc12a59111c660fad1081dbb678c/uiautomator2-3.12.0.tar.gz", hash = "sha256:4d0d6854f7fca828f303c709f74c1c10f2eb8061cd8c4ed71f54d23c897ee3b6", size = 4727113, upload-time = "2026-12-15T05:11:59.598Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/15/05/0325211e69a5f4c0be17872e19f3c4f0ce8511d35f7e5e74f44143127609/uiautomator2-3.16.0.tar.gz", hash = "sha256:52b8e871cae6a820be77b0b95661f449db633157ccb9b13c54faf77b20c4355b", size = 4773916, upload-time = "2026-12-29T01:01:22.643Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/13/b6/4d2952b5b1e2446f427e5c6ae39043babc3abfa032c03495823a99b8d8e8/uiautomator2-3.12.0-py3-none-any.whl", hash = "sha256:407d485b5e4db1bb939e2a014618ccd852855d3a3e4ad15aa84fecce5306efe7", size = 3639034, upload-time = "2026-12-15T05:11:56.853Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/4f/57c74f1b7f30f3a659606160422c4a4bf96cf2d5e75b24f4b4ae2e3c6b26/uiautomator2-3.16.0-py3-none-any.whl", hash = "sha256:d84c0663c7ab0177dfb209327917c130cbf260b4d175294a225833256bb6d964", size = 3660292, upload-time = "2026-12-29T01:01:20.332Z" },
 ]
 
 [[package]]
